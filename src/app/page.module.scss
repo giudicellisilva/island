@@ -1,0 +1,38 @@
+@import "./src/app/variables";
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: $background-primary;
+  padding: 2px 27px;
+  border-bottom: 2px $background-secundary solid;
+  box-sizing: border-box;
+}
+
+.link_login{
+  background-color: $background-primary;
+  color: $color-primary;
+
+  padding: 7px 27px;
+
+  font-size: 18px;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+}
+
+.content{
+    background-image: url("/assets/backgrounds/backgound_island.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    object-fit: cover;
+    height: calc(100% - 38px);
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-left: 47px;
+    
+}
